@@ -185,23 +185,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://spaceflightnewsapi.net)
 - [Documentation](https://api.spaceflightnewsapi.net/v4/docs/)
+- [API reference](https://api.spaceflightnewsapi.net/v4/docs)
 - [Changelog](https://github.com/TheSpaceDevs/spaceflightnewsapi/releases)
+- [Blog](https://www.spaceflightnewsapi.net/blog)
 - [GitHub](https://github.com/TheSpaceDevs)
 
 ## API Evangelist rating
 
-**Kin Score 22.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 22.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 21.9 |
+| Discoverability | 71.4 |
+| Contract quality | 25.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 14.3 |
 | Access clarity | 0.0 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 27.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,6 +226,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
